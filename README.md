@@ -2,7 +2,7 @@
 
 **Das Karten- und Mod-Archiv von Wolfenstein ciTy als portable Windows-App.**
 
-[**Windows-EXE herunterladen · 26.12.003**](https://github.com/WolfensteinCity/city-map-downloader-releases/releases/download/v26.12.003/ciTy-Map-Downloader-26.12.003-win-x64.exe) · [Release-Notizen](https://github.com/WolfensteinCity/city-map-downloader-releases/releases/tag/v26.12.003) · [Auf Wolfenstein ciTy](https://rtcw-city.de/app.php/dlext/details?df_id=3039)
+[**Windows-EXE herunterladen · 26.12.007**](https://github.com/WolfensteinCity/city-map-downloader-releases/releases/download/v26.12.007/Wolfenstein-ciTy-Downloader-26.12.007-win-x64.exe) · [Release-Notizen](https://github.com/WolfensteinCity/city-map-downloader-releases/releases/tag/v26.12.007) · [Auf Wolfenstein ciTy](https://rtcw-city.de/app.php/dlext/details?df_id=3039)
 
 > Öffentliche Vorschau für Windows 11 (64 Bit). Windows 10 wurde nicht verifiziert.
 
@@ -24,10 +24,10 @@
 **Hinweis:** Die aktuelle Vorschau ist nicht digital signiert; Windows SmartScreen kann deshalb eine Warnung anzeigen. Nutze den offiziellen Download und vergleiche bei Bedarf den SHA-256-Wert mit dem beim GitHub-Asset angezeigten Wert.
 
 <details>
-<summary>SHA-256 für 26.12.003</summary>
+<summary>SHA-256 für 26.12.007</summary>
 
 
-`9d53f720484565e6991c661bbf8c3a2a27975b172040f821539dc4266470744d`
+`33132d4312fbe40d4431352062a18f5ece68700ef39616e6eea614d3cebf4005`
 
 </details>
 
